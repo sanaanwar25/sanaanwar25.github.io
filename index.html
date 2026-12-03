@@ -4,210 +4,395 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Sana Anvar Zadath - Computer Science Engineering Student, AI/ML and Full-Stack Developer.">
+    <meta name="theme-color" content="#080b16">
+    <meta name="description" content="Sana Anvar Zadath - Computer Science Engineering student, AI/ML enthusiast and Full-Stack Developer. Explore my projects, skills and experience.">
     <title>Sana Anvar Zadath | Developer Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-    <header class="navbar">
-        <a href="#home" class="logo">Sana<span>.</span></a>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="grid-background"></div>
 
-        <nav>
-            <a href="#home">Home</a>
+    <header class="navbar">
+        <a href="#home" class="logo">S<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact" class="nav-contact">Let's Talk ↗</a>
         </nav>
-
-        <a href="#contact" class="nav-button">Let's Talk ↗</a>
     </header>
 
     <main>
-
-        <section id="home" class="hero">
+        <!-- HERO -->
+        <section class="hero section" id="home">
             <div class="hero-content">
-                <p class="intro-tag">WELCOME TO MY PORTFOLIO</p>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    OPEN TO LEARNING & OPPORTUNITIES
+                </div>
 
-                <h1>Hi, I'm <span>Sana Anvar Zadath</span></h1>
+                <p class="eyebrow">HELLO, WORLD! I'M</p>
+                <h1>Sana Anvar <span>Zadath.</span></h1>
 
-                <h2>Computer Science Student & Developer</h2>
+                <h2>Computer Science Student <br>
+                    <span class="gradient-text">AI/ML & Full-Stack Developer</span>
+                </h2>
 
                 <p class="hero-description">
-                    Passionate about Artificial Intelligence, Machine Learning
-                    and Full-Stack Development. I enjoy transforming ideas
-                    into practical applications and meaningful digital experiences.
+                    I build meaningful digital experiences and explore the possibilities
+                    of Artificial Intelligence. Passionate about learning, creating
+                    and turning ideas into practical solutions.
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="primary-button">Explore My Work ↗</a>
-                    <a href="#contact" class="secondary-button">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary">Explore My Work <span>↗</span></a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
                 </div>
 
                 <div class="social-links">
                     <a href="https://github.com/sanaanwar25" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <span></span>
                     <a href="https://www.linkedin.com/in/sana-anvar-zadath-0b476129a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
                 </div>
             </div>
 
             <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="floating-chip chip-ai">✦ AI / ML</div>
+                <div class="floating-chip chip-code">&lt; / &gt; CODE</div>
+                <div class="floating-chip chip-idea">✧ CREATE</div>
+
                 <div class="profile-card">
-                    <div class="profile-icon">S</div>
-                    <p class="profile-small">COMPUTER SCIENCE ENGINEERING</p>
-                    <h3>Building. Learning. Innovating.</h3>
-                    <p>AI/ML · Full-Stack · Generative AI</p>
-                    <div class="availability">
-                        <span></span> Open to learning and opportunities
+                    <div class="card-top">
+                        <span class="card-dot"></span>
+                        <span class="card-dot"></span>
+                        <span class="card-dot"></span>
+                        <span class="card-label">ABOUT.SANA</span>
+                    </div>
+
+                    <div class="profile-symbol">S<span>.</span></div>
+                    <h3>Building.<br>Learning.<br><span>Innovating.</span></h3>
+                    <div class="card-divider"></div>
+                    <p>Curiosity meets creativity.</p>
+                    <div class="card-tags">
+                        <span>Python</span><span>AI</span><span>Web</span>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span></span> SCROLL TO EXPLORE
+            </a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section content-section" id="about">
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+                <p>A little about my journey, interests and what drives me.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card glass-card reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Who I Am</h3>
+                    <p>
+                        I'm a Computer Science and Engineering student at
+                        Vidya Academy of Science and Technology, Thrissur.
+                        I enjoy exploring technology and developing applications
+                        that solve practical problems.
+                    </p>
+                    <p>
+                        My interests include Artificial Intelligence, Machine
+                        Learning, Generative AI and Full-Stack Development.
+                        I believe in continuous learning and improving through
+                        hands-on projects.
+                    </p>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card glass-card reveal">
+                        <span class="stat-number">2027</span>
+                        <span class="stat-label">Graduation Year</span>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <span class="stat-number">8.61</span>
+                        <span class="stat-label">CGPA / 10</span>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <span class="stat-number">AI + Web</span>
+                        <span class="stat-label">Areas of Interest</span>
+                    </div>
+                    <div class="stat-card glass-card reveal">
+                        <span class="stat-number">Always</span>
+                        <span class="stat-label">Learning & Growing</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="about" class="section">
-            <p class="section-label">GET TO KNOW ME</p>
-            <h2 class="section-title">About <span>Me</span></h2>
-
-            <div class="about-content">
-                <p>
-                    I'm a B.Tech Computer Science and Engineering student at
-                    Vidya Academy of Science and Technology, Thrissur.
-                    I have a strong interest in Artificial Intelligence,
-                    Machine Learning, Generative AI and Full-Stack Development.
-                </p>
-
-                <p>
-                    Through academic projects, internships and practical learning,
-                    I enjoy exploring new technologies and developing applications
-                    that solve real-world problems. I'm continuously improving
-                    my skills and exploring open-source opportunities.
-                </p>
+        <!-- SKILLS -->
+        <section class="section content-section" id="skills">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY TOOLKIT</p>
+                <h2>Technical <span class="gradient-text">Skills</span></h2>
+                <p>Technologies and tools I work with and continue to explore.</p>
             </div>
-        </section>
-
-        <section id="skills" class="section">
-            <p class="section-label">WHAT I WORK WITH</p>
-            <h2 class="section-title">Technical <span>Skills</span></h2>
 
             <div class="skills-grid">
-                <div class="skill-card">
+                <article class="skill-card glass-card reveal">
+                    <div class="card-icon">⌘</div>
                     <h3>Programming</h3>
-                    <p>Python · Java · C · SQL · JavaScript</p>
-                </div>
+                    <div class="skill-tags">
+                        <span>Python</span><span>Java</span><span>C</span><span>SQL</span><span>JavaScript</span>
+                    </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card glass-card reveal">
+                    <div class="card-icon">⌘</div>
                     <h3>Web Development</h3>
-                    <p>HTML · CSS · React · Node.js · Express.js</p>
-                </div>
+                    <div class="skill-tags">
+                        <span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span><span>Express</span>
+                    </div>
+                </article>
 
-                <div class="skill-card">
+                <article class="skill-card glass-card reveal">
+                    <div class="card-icon">✧</div>
                     <h3>AI & Machine Learning</h3>
-                    <p>Machine Learning · Deep Learning · TensorFlow · Generative AI</p>
-                </div>
+                    <div class="skill-tags">
+                        <span>Machine Learning</span><span>Deep Learning</span><span>TensorFlow</span><span>Generative AI</span>
+                    </div>
+                </article>
 
-                <div class="skill-card">
-                    <h3>Databases & Tools</h3>
-                    <p>MongoDB · MySQL · Git · GitHub · FastAPI</p>
-                </div>
+                <article class="skill-card glass-card reveal">
+                    <div class="card-icon">▧</div>
+                    <h3>Tools & Databases</h3>
+                    <div class="skill-tags">
+                        <span>MongoDB</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>FastAPI</span>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <section id="projects" class="section">
-            <p class="section-label">THINGS I'VE BUILT</p>
-            <h2 class="section-title">Featured <span>Projects</span></h2>
+        <!-- PROJECTS -->
+        <section class="section content-section" id="projects">
+            <div class="section-heading reveal">
+                <p class="eyebrow">THINGS I'VE CREATED</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>A selection of projects, experiments and practical solutions.</p>
+            </div>
 
             <div class="projects-grid">
-                <article class="project-card">
-                    <p class="project-number">01 / FULL-STACK</p>
+                <article class="project-card glass-card reveal">
+                    <div class="project-top">
+                        <span class="project-icon">◎</span>
+                        <span class="project-number">01 / WEB</span>
+                    </div>
                     <h3>ConnectSphere</h3>
-                    <p>A social media web application developed during my CodeAlpha experience.</p>
-                    <p class="tech-stack">React · Node.js · Express · MongoDB</p>
-                    <a href="https://github.com/sanaanwar25/codealpha---ConnectSphere" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+                    <p>A social networking application project focused on connecting people through a web-based platform.</p>
+                    <div class="skill-tags"><span>JavaScript</span><span>Web Development</span></div>
+                    <a class="project-link" href="https://github.com/sanaanwar25/codealpha---ConnectSphere" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
                 </article>
 
-                <article class="project-card">
-                    <p class="project-number">02 / FULL-STACK</p>
+                <article class="project-card glass-card reveal">
+                    <div class="project-top">
+                        <span class="project-icon">✓</span>
+                        <span class="project-number">02 / WEB</span>
+                    </div>
                     <h3>TaskFlow</h3>
-                    <p>A project management dashboard built to organize and manage tasks.</p>
-                    <p class="tech-stack">React · Node.js · Express · MongoDB</p>
-                    <a href="https://github.com/sanaanwar25/codealpha---TaskFlow" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+                    <p>A task management application designed to organize activities and support productivity.</p>
+                    <div class="skill-tags"><span>JavaScript</span><span>Web Development</span></div>
+                    <a class="project-link" href="https://github.com/sanaanwar25/codealpha---TaskFlow" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
                 </article>
 
-                <article class="project-card">
-                    <p class="project-number">03 / MACHINE LEARNING</p>
-                    <h3>FlyRank ML Internship</h3>
-                    <p>Machine learning internship work involving data processing, embeddings and intent modeling.</p>
-                    <p class="tech-stack">Python · Machine Learning · Jupyter</p>
-                    <a href="https://github.com/sanaanwar25/flyrank-ml-internship-sana" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+                <article class="project-card glass-card reveal">
+                    <div class="project-top">
+                        <span class="project-icon">↔</span>
+                        <span class="project-number">03 / APPLICATION</span>
+                    </div>
+                    <h3>E-Commerce Price & Review Comparison</h3>
+                    <p>A project focused on comparing product prices and customer reviews to help users make informed shopping decisions.</p>
+                    <div class="skill-tags"><span>Price Comparison</span><span>Product Reviews</span></div>
+                    <span class="project-note">Project details available on request</span>
                 </article>
 
-                <article class="project-card">
-                    <p class="project-number">04 / PYTHON</p>
-                    <h3>Python Preparation</h3>
-                    <p>Structured Python practice and preparation for open-source contributions.</p>
-                    <p class="tech-stack">Python</p>
-                    <a href="https://github.com/sanaanwar25/python-preparation" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+                <article class="project-card glass-card reveal">
+                    <div class="project-top">
+                        <span class="project-icon">⌘</span>
+                        <span class="project-number">04 / PYTHON</span>
+                    </div>
+                    <h3>Python Mini Projects</h3>
+                    <p>A collection of beginner-friendly Python applications including a calculator, number guessing game, password generator and to-do list.</p>
+                    <div class="skill-tags"><span>Python</span><span>Problem Solving</span></div>
+                    <a class="project-link" href="https://github.com/sanaanwar25/python-mini-projects" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
                 </article>
+            </div>
+
+            <div class="more-projects reveal">
+                <p>Explore more of my code and experiments on GitHub.</p>
+                <a href="https://github.com/sanaanwar25" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit My GitHub ↗</a>
             </div>
         </section>
 
-        <section id="experience" class="section">
-            <p class="section-label">MY JOURNEY</p>
-            <h2 class="section-title">Experience & <span>Education</span></h2>
+        <!-- EXPERIENCE -->
+        <section class="section content-section" id="experience">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY JOURNEY</p>
+                <h2>Experience & <span class="gradient-text">Education</span></h2>
+                <p>Learning through internships, academic work and practical experiences.</p>
+            </div>
 
             <div class="timeline">
-                <div class="timeline-item">
-                    <p class="timeline-date">JULY 2026 – SEPTEMBER 2026</p>
-                    <h3>AI / ML Engineering Intern</h3>
-                    <p>FlyRank</p>
-                    <p>Worked on machine learning tasks including data wrangling, embedding generation and intent modeling.</p>
-                </div>
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>JULY – SEPTEMBER 2026</span><span class="timeline-type">INTERNSHIP</span></div>
+                        <h3>AI/ML Engineering Intern</h3>
+                        <h4>FlyRank</h4>
+                        <p>Worked on machine learning internship tasks and practical AI/ML learning activities.</p>
+                    </div>
+                </article>
 
-                <div class="timeline-item">
-                    <p class="timeline-date">MAY 2026 – JUNE 2026</p>
-                    <h3>Full-Stack Development Intern</h3>
-                    <p>CodeAlpha</p>
-                    <p>Developed web applications and worked with REST APIs, authentication and databases.</p>
-                </div>
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>MAY – JUNE 2026</span><span class="timeline-type">INTERNSHIP</span></div>
+                        <h3>Full-Stack Development Intern</h3>
+                        <h4>CodeAlpha</h4>
+                        <p>Gained practical exposure to full-stack development through assigned project work.</p>
+                    </div>
+                </article>
 
-                <div class="timeline-item">
-                    <p class="timeline-date">NOVEMBER 2025 – JANUARY 2026</p>
-                    <h3>AI / ML Intern</h3>
-                    <p>Infosys</p>
-                    <p>Worked on an emotion detection and music recommendation project.</p>
-                </div>
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>NOVEMBER 2025 – JANUARY 2026</span><span class="timeline-type">INTERNSHIP</span></div>
+                        <h3>AI/ML Intern</h3>
+                        <h4>Infosys</h4>
+                        <p>Developed knowledge of Artificial Intelligence and Machine Learning through internship learning activities.</p>
+                    </div>
+                </article>
 
-                <div class="timeline-item">
-                    <p class="timeline-date">2023 – 2027</p>
-                    <h3>B.Tech Computer Science and Engineering</h3>
-                    <p>Vidya Academy of Science and Technology, Thrissur</p>
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>JUNE 2025</span><span class="timeline-type">LEARNING EXPERIENCE</span></div>
+                        <h3>Artificial Intelligence Learning Experience</h3>
+                        <h4>Qnayds</h4>
+                        <p>Learned core AI concepts, explored real-world applications and participated in practical tasks involving Machine Learning workflows and AI problem-solving.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>JULY 2024</span><span class="timeline-type">INTERNSHIP</span></div>
+                        <h3>Cyber Security Intern</h3>
+                        <h4>Qnayds</h4>
+                        <p>Learned cybersecurity fundamentals and ethical hacking concepts, explored system vulnerabilities and security threats, and gained awareness of prevention practices.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass-card">
+                        <div class="timeline-meta"><span>2023 – 2027</span><span class="timeline-type">EDUCATION</span></div>
+                        <h3>B.Tech – Computer Science and Engineering</h3>
+                        <h4>Vidya Academy of Science and Technology, Thrissur</h4>
+                        <p>Building a strong foundation in computer science, programming, software development and emerging technologies. CGPA: 8.61 / 10.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="section content-section" id="certifications">
+            <div class="section-heading reveal">
+                <p class="eyebrow">PROOF OF LEARNING</p>
+                <h2>Certifications & <span class="gradient-text">Achievements</span></h2>
+                <p>A place for verified certificates, courses and achievements.</p>
+            </div>
+
+            <div class="certificate-card glass-card reveal">
+                <div class="certificate-icon">✧</div>
+                <div>
+                    <h3>My Learning Journey</h3>
+                    <p>
+                        I'm continuously developing my skills through internships,
+                        technical learning and hands-on projects. Verified
+                        certificates and achievements will be added here.
+                    </p>
+                    <a href="https://www.linkedin.com/in/sana-anvar-zadath-0b476129a/" target="_blank" rel="noopener noreferrer" class="project-link">Connect on LinkedIn ↗</a>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="section contact-section">
-            <p class="section-label">LET'S CONNECT</p>
-            <h2 class="section-title">Have an idea? Let's <span>talk.</span></h2>
-            <p>I'm always interested in learning, collaborating and exploring new opportunities.</p>
+        <!-- LEARNING -->
+        <section class="section content-section" id="learning">
+            <div class="section-heading reveal">
+                <p class="eyebrow">ALWAYS IMPROVING</p>
+                <h2>Learning & <span class="gradient-text">Practice</span></h2>
+                <p>Small steps, consistent practice and continuous growth.</p>
+            </div>
 
-            <div class="hero-buttons">
-                <a href="mailto:basithanvar13@gmail.com" class="primary-button">Email Me ↗</a>
-                <a href="https://www.linkedin.com/in/sana-anvar-zadath-0b476129a/" target="_blank" rel="noopener noreferrer" class="secondary-button">Connect on LinkedIn</a>
+            <div class="learning-grid">
+                <article class="learning-card glass-card reveal">
+                    <div class="card-icon">⌨</div>
+                    <h3>Python Preparation</h3>
+                    <p>A structured collection of Python practice and programming exercises as part of my continuous learning journey.</p>
+                    <a class="project-link" href="https://github.com/sanaanwar25/python-preparation" target="_blank" rel="noopener noreferrer">Explore Practice Repository ↗</a>
+                </article>
+
+                <article class="learning-card glass-card reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Python Mini Projects</h3>
+                    <p>Practicing programming through small applications such as a calculator, guessing game, password generator and to-do list.</p>
+                    <a class="project-link" href="https://github.com/sanaanwar25/python-mini-projects" target="_blank" rel="noopener noreferrer">Explore Mini Projects ↗</a>
+                </article>
             </div>
         </section>
 
+        <!-- CONTACT -->
+        <section class="section content-section contact-section" id="contact">
+            <div class="contact-card reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have an idea? <br><span class="gradient-text">Let's build something great.</span></h2>
+                <p>I'm always interested in learning, collaborating and exploring new opportunities in technology.</p>
+
+                <div class="contact-buttons">
+                    <a href="https://www.linkedin.com/in/sana-anvar-zadath-0b476129a/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Connect on LinkedIn ↗</a>
+                    <a href="https://github.com/sanaanwar25" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Explore GitHub ↗</a>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <p>Designed & Built by Sana Anvar Zadath</p>
-        <p>© 2026 · Learning, Building & Growing.</p>
+    <footer class="footer">
+        <a href="#home" class="logo">S<span>.</span></a>
+        <p>Designed & built with curiosity by Sana Anvar Zadath.</p>
+        <p class="copyright">© <span id="year"></span> All rights reserved.</p>
     </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
 
     <script src="script.js"></script>
 </body>
