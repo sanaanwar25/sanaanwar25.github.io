@@ -1,6 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-    // Reveal sections as they enter the screen
+    // Reveal content when it enters the screen
     const revealElements = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window) {
@@ -11,36 +11,75 @@ document.addEventListener("DOMContentLoaded", () => {
                     observer.unobserve(entry.target);
                 }
             });
-        }, {
-            threshold: 0.12
-        });
+        }, { threshold: 0.12 });
 
-        revealElements.forEach((element) => {
-            revealObserver.observe(element);
-        });
+        revealElements.forEach((element) => revealObserver.observe(element));
     } else {
-        revealElements.forEach((element) => {
-            element.classList.add("visible");
-        });
+        revealElements.forEach((element) => element.classList.add("visible"));
     }
 
-    // Mobile navigation menu
+    // Mobile navigation
     const menuToggle = document.getElementById("menuToggle");
     const navLinks = document.getElementById("navLinks");
 
     if (menuToggle && navLinks) {
         menuToggle.addEventListener("click", () => {
-            navLinks.classList.toggle("open");
+            const isOpen = navLinks.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
         });
 
         navLinks.querySelectorAll("a").forEach((link) => {
             link.addEventListener("click", () => {
                 navLinks.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
             });
         });
     }
 
-    // Highlight the active navigation link
+    // Typing animation
+    const typingElement = document.getElementById("typingText");
+    const phrases = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Generative AI",
+        "Full-Stack Development",
+        "Creative Problem Solving"
+    ];
+
+    if (typingElement) {
+        let phraseIndex = 0;
+        let characterIndex = 0;
+        let deleting = false;
+
+        function typeEffect() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (deleting) {
+                characterIndex--;
+            } else {
+                characterIndex++;
+            }
+
+            typingElement.textContent = currentPhrase.substring(0, characterIndex);
+
+            let delay = deleting ? 45 : 85;
+
+            if (!deleting && characterIndex === currentPhrase.length) {
+                deleting = true;
+                delay = 1300;
+            } else if (deleting && characterIndex === 0) {
+                deleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                delay = 350;
+            }
+
+            window.setTimeout(typeEffect, delay);
+        }
+
+        typeEffect();
+    }
+
+    // Active navigation link
     const sections = document.querySelectorAll("main section[id]");
     const navigationLinks = document.querySelectorAll(".nav-links a");
 
@@ -56,35 +95,46 @@ document.addEventListener("DOMContentLoaded", () => {
                     });
                 }
             });
-        }, {
-            rootMargin: "-35% 0px -55% 0px"
-        });
+        }, { rootMargin: "-35% 0px -55% 0px" });
 
-        sections.forEach((section) => {
-            sectionObserver.observe(section);
-        });
+        sections.forEach((section) => sectionObserver.observe(section));
     }
 
-    // Automatically update the footer year
-    const year = document.getElementById("year");
+    // Page reading progress
+    const progressBar = document.getElementById("pageProgress");
 
+    function updateProgress() {
+        if (!progressBar) return;
+
+        const scrollableHeight =
+            document.documentElement.scrollHeight - window.innerHeight;
+
+        const progress = scrollableHeight > 0
+            ? (window.scrollY / scrollableHeight) * 100
+            : 0;
+
+        progressBar.style.width = `${progress}%`;
+    }
+
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+
+    // Footer year
+    const year = document.getElementById("year");
     if (year) {
         year.textContent = new Date().getFullYear();
     }
 
-    // Back-to-top button
+    // Back to top
     const backToTop = document.getElementById("backToTop");
 
     if (backToTop) {
         window.addEventListener("scroll", () => {
             backToTop.classList.toggle("show", window.scrollY > 450);
-        });
+        }, { passive: true });
 
         backToTop.addEventListener("click", () => {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+            window.scrollTo({ top: 0, behavior: "smooth" });
         });
     }
 });
